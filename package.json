@@ -1,0 +1,32 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twiggy Genie - AI Food Ordering Platform over MCP",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "build": "npm --workspace=server run build && npm --workspace=client run build",
+    "build:server": "npm --workspace=server run build",
+    "build:client": "npm --workspace=client run build",
+    "start": "npm --workspace=server run start",
+    "seed": "tsx scripts/seed.ts",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "npm --workspace=server run typecheck && npm --workspace=client run typecheck && tsc --noEmit -p tsconfig.tools.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.4"
+  }
+}
