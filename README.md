@@ -18,10 +18,17 @@ Twiggy Genie is a full-stack, security-hardened AI food ordering platform integr
 
 ## Screenshots
 
-> Add UI screenshots in `docs/screenshots/` after capturing local or deployed views:
-> - Landing Page & Featured Restaurants
-> - Genie AI Chat with Live Tool Call Traces & Cart Panel
-> - Live Order Tracking SSE Timeline
+### Landing Page & Featured Overview
+![Twiggy Genie Landing Page](docs/screenshots/landing.png)
+
+### Genie AI Chat with Live MCP Tool Call Traces
+![Twiggy Genie AI Chat and Tool Traces](docs/screenshots/chat.png)
+
+### Live Order Tracking
+![Twiggy Genie Live Orders](docs/screenshots/orders.png)
+
+### Profile, Dietary Guardrails & Order Memory
+![Twiggy Genie Profile and Guardrails](docs/screenshots/profile.png)
 
 ---
 
@@ -64,8 +71,10 @@ twiggy-genie/
 
 ## Installation & Environment Configuration
 
-1. Install workspace dependencies from the repository root:
+1. Clone the repository and install workspace dependencies from the repository root:
    ```bash
+   git clone https://github.com/lakshya0052005/twiggy-genie.git
+   cd twiggy-genie
    npm install
    ```
 
